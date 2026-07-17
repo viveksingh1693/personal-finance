@@ -1,0 +1,6 @@
+{
+  "name": "Personal Finance AI",
+  "description": "An AI-powered personal finance management module of Personal OS, leveraging Google Sheets as a primary database, Google Drive, Docs, Gmail, and Calendar APIs for a high-fidelity, low-cost financial companion.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
